@@ -1,0 +1,426 @@
+css
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+/* Main Dashboard Flexbox Shell */
+.dashboard-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* =========================================
+   1. SIDEBAR (Flex Column)
+   ========================================= */
+.sidebar {
+  width: 250px;
+  background-color: #0f172a;
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 18px;
+  flex-shrink: 0;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 10px 26px;
+  border-bottom: 1px solid #1e293b;
+}
+
+.brand-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #38bdf8, #6366f1);
+}
+
+.sidebar-brand h2 {
+  font-size: 20px;
+  letter-spacing: 0.5px;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 24px;
+  flex: 1;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 14.5px;
+  font-weight: 500;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+.nav-item.active {
+  border-left: 4px solid #6366f1;
+}
+
+.sidebar-footer {
+  border-top: 1px solid #1e293b;
+  padding-top: 18px;
+}
+
+.admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6366f1, #ec4899);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.admin-profile h4 {
+  font-size: 14px;
+  color: #f8fafc;
+}
+
+.admin-profile p {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* =========================================
+   2. MAIN CONTAINER & TOPBAR (Flexbox)
+   ========================================= */
+.main-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 26px 32px;
+  gap: 26px;
+}
+
+.topbar {
+  background: #ffffff;
+  padding: 18px 24px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.topbar-title h1 {
+  font-size: 22px;
+  color: #0f172a;
+}
+
+.topbar-title p {
+  font-size: 13.5px;
+  color: #64748b;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-input {
+  padding: 9px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 13.5px;
+  width: 220px;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+.btn-notify {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn-export {
+  background: #4f46e5;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 9px 16px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  font-weight: 600;
+  transition: background 0.25s ease;
+}
+
+.btn-export:hover {
+  background: #4338ca;
+}
+
+/* =========================================
+   3. STATISTICS CARDS (Flexbox Wrap)
+   ========================================= */
+.stats-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.stat-card {
+  flex: 1 1 210px;
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.1);
+}
+
+.stat-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stat-label {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.stat-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.stat-icon.blue   { background: #e0e7ff; color: #4f46e5; }
+.stat-icon.purple { background: #f3e8ff; color: #9333ea; }
+.stat-icon.orange { background: #ffedd5; color: #ea580c; }
+.stat-icon.pink   { background: #fce7f3; color: #db2777; }
+
+.stat-value {
+  font-size: 26px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.stat-trend {
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.stat-trend.positive { color: #10b981; }
+.stat-trend.negative { color: #f59e0b; }
+
+/* =========================================
+   4. RECENT ACTIVITY & SUMMARY (Flexbox)
+   ========================================= */
+.content-split {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.panel {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.activity-panel {
+  flex: 2 1 480px;
+}
+
+.summary-panel {
+  flex: 1 1 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.panel-header h2 {
+  font-size: 18px;
+  color: #0f172a;
+}
+
+.view-all {
+  font-size: 13px;
+  color: #4f46e5;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.activity-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.activity-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.activity-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.activity-badge.green  { background: #dcfce7; color: #16a34a; }
+.activity-badge.blue   { background: #dbeafe; color: #2563eb; }
+.activity-badge.amber  { background: #fef3c7; color: #d97706; }
+.activity-badge.purple { background: #f3e8ff; color: #9333ea; }
+
+.activity-details {
+  flex: 1;
+}
+
+.activity-details p {
+  font-size: 14px;
+  color: #1e293b;
+}
+
+.activity-details span {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.status-pill {
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.status-pill.completed { background: #dcfce7; color: #15803d; }
+.status-pill.new       { background: #dbeafe; color: #1d4ed8; }
+.status-pill.pending   { background: #fef3c7; color: #b45309; }
+.status-pill.system    { background: #f1f5f9; color: #475569; }
+
+/* Progress Bars */
+.progress-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13.5px;
+  color: #475569;
+}
+
+.progress-bar {
+  height: 10px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 20px;
+}
+
+.progress-fill.blue   { background: #4f46e5; }
+.progress-fill.green  { background: #10b981; }
+.progress-fill.orange { background: #f97316; }
+
+/* =========================================
+   5. RESPONSIVE FLEXBOX MEDIA QUERIES
+   ========================================= */
+@media (max-width: 850px) {
+  .dashboard-wrapper {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    padding: 16px;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: 14px;
+  }
+
+  .sidebar-footer {
+    display: none;
+  }
+
+  .main-container {
+    padding: 20px 16px;
+  }
+}

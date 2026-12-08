@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineStream — Movie Streaming Homepage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="#" class="logo">Cine<span>Stream</span></a>
+      <nav class="nav-links">
+        <a href="#featured" class="active">Home</a>
+        <a href="#trending">Trending</a>
+        <a href="#scifi">Sci-Fi &amp; Action</a>
+        <a href="#drama">Critics' Choice</a>
+      </nav>
+    </div>
+
+    <div class="nav-right">
+      <input type="search" class="search-box" placeholder="Titles, genres, actors...">
+      <div class="user-badge">AD</div>
+    </div>
+  </header>
+
+  <!-- 1. Featured Movie Banner -->
+  <section id="featured" class="hero-banner">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="featured-tag">#1 IN MOVIES TODAY</span>
+      <h1 class="hero-title">BEYOND THE HORIZON</h1>
+      <div class="hero-meta">
+        <span class="match">98% Match</span>
+        <span>2026</span>
+        <span class="maturity">UA 13+</span>
+        <span>2h 24m</span>
+        <span class="quality">4K HDR</span>
+      </div>
+      <p class="hero-desc">
+        When a deep-space signal echoes from an uncharted exoplanet, a lone crew embarks on a high-stakes mission across the edge of the solar system to uncover humanity's origin.
+      </p>
+      <div class="hero-buttons">
+        <a href="#" class="btn-play">&#9654; Play Now</a>
+        <a href="#" class="btn-info">+ My Watchlist</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Category Section 1: Trending Now -->
+  <main class="catalog">
+    <section id="trending" class="category-section">
+      <div class="section-header">
+        <h2>Trending Now</h2>
+        <a href="#" class="see-all">Explore All &rsaquo;</a>
+      </div>
+
+      <div class="movie-grid">
+        <!-- Movie Card 1 -->
+        <div class="movie-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5CwvIzRqDdGb51sQXrvrl9xGGH-1qGbgZaR2gZtuloZYeiikGePTB_6w&s=10" alt="Neon Chase">
+          <span class="rating-pill">&#9733; 8.9</span>
+          <div class="card-overlay">
+            <h3>Neon Chase</h3>
+            <p class="meta">Action &bull; 2h 08m</p>
+            <div class="card-btns">
+              <button type="button" class="play-sm">&#9654; Watch</button>
+              <button type="button" class="add-sm" title="Add to List">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Movie Card 2 -->
+        <div class="movie-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKw8TQ8uydh0Q_Ku9SmdVnbG-YPpKvYRHbb7kggswv-qwMZGZU-3ac_xo&s=10" alt="The Last Reel">
+          <span class="rating-pill">&#9733; 8.5</span>
+          <div class="card-overlay">
+            <h3>The Last Reel</h3>
+            <p class="meta">Mystery &bull; 1h 56m</p>
+            <div class="card-btns">
+              <button type="button" class="play-sm">&#9654; Watch</button>
+              <button type="button" class="add-sm" title="Add to List">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Movie Card 3 -->
+        <div class="movie-card">
+          <img src="https://m.media-amazon.com/images/M/MV5BODRhMzliNTYtOGE5Yi00ZDE5LWIyMjMtNTI5NTZkM2YwMDc5XkEyXkFqcGc@._V1_QL75_UX190_CR0,2,190,281_.jpg" alt="Shadow Kingdom">
+          <span class="rating-pill">&#9733; 9.1</span>
+          <div class="card-overlay">
+            <h3>Shadow Kingdom</h3>
+            <p class="meta">Fantasy &bull; 2h 35m</p>
+            <div class="card-btns">
+              <button type="button" class="play-sm">&#9654; Watch</button>
+              <button type="button" class="add-sm" title="Add to List">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Movie Card 4 -->
+        <div class="movie-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_36hRBmar20CQ-NkYT8RHqW4IqGiF6FRZoNo7DoFvFQ&s" alt="Midnight Express">
+          <span class="rating-pill">&#9733; 8.3</span>
+          <div class="card-overlay">
+            <h3>Midnight Express</h3>
+            <p class="meta">Thriller &bull; 2h 02m</p>
+            <div class="card-btns">
+              <button type="button" class="play-sm">&#9654; Watch</button>
+              <button type="button" class="add-sm" title="Add to List">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Category Section 2: Sci-Fi & Adventure -->
+    <section id="scifi" class="category-section">
+      <div class="section-header">
+        <h2>Sci-Fi &amp; Blockbuster Action</h2>
+        <a href="#" class="see-all">Explore All &rsaquo;</a>
+      </div>
+
+      <div class="movie-grid">
+        <!-- Movie Card 5 -->
+        <div class="movie-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXpBInjln9muFXrUZzi5tXWvJTR2vJKyBgkOe8RE5ZsQ&s=10" alt="Orbital Zero">
+          <span class="rating-pill">&#9733; 8.8</span>
+          <div class="card-overlay">
+            <h3>Orbital Zero</h3>
+            <p class="meta">Sci-Fi &bull; 2h 18m</p>
+            <div class="card-btns">
+              <button type="button" class="play-sm">&#9654; Watch</button>
+              <button type="button" class="add-sm" title="Add to List">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Movie Card 6 -->
+        <div class="movie-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxqdBw2sxmTK5YryO60cxklsiPsZR57bYE1cAD94akwQ&s=10" alt="Cyber Protocol">
+          <span class="rating-pill">&#9733; 8.4</span>
+          <div class="card-overlay">
+            <h3>Cyber Protocol</h3>
+            <p class="meta">Cyberpunk &bull; 2h 11m</p>
+            <div class="card-btns">
+              <button type="button" class="play-sm">&#9654; Watch</button>
+              <button type="button" class="add-sm" title="Add to List">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Movie Card 7 -->
+        <div class="movie-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS74BETbtFQGuZbVyunWaTMoT330j3cVM8LGEbG-FHhtw&s=10" alt="Summit Storm">
+          <span class="rating-pill">&#9733; 8.6</span>
+          <div class="card-overlay">
+            <h3>Summit Storm</h3>
+            <p class="meta">Adventure &bull; 1h 59m</p>
+            <div class="card-btns">
+              <button type="button" class="play-sm">&#9654; Watch</button>
+              <button type="button" class="add-sm" title="Add to List">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Movie Card 8 -->
+        <div class="movie-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNmb03MwBrglxtUF0Yr5xUQy-1OsmY560gFvHo1nzVsA&s=10" alt="Solaris Drift">
+          <span class="rating-pill">&#9733; 9.0</span>
+          <div class="card-overlay">
+            <h3>Solaris Drift</h3>
+            <p class="meta">Sci-Fi Drama &bull; 2h 29m</p>
+            <div class="card-btns">
+              <button type="button" class="play-sm">&#9654; Watch</button>
+              <button type="button" class="add-sm" title="Add to List">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 CineStream Entertainment. Stream in 4K Ultra HD anywhere.</p>
+  </footer>
+
+</body>
+</html>

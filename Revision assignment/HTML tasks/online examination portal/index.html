@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Examination Portal</title>
+</head>
+<body>
+
+  <header>
+    <h1>Online Examination Portal</h1>
+    <p><strong>Subject:</strong> Web Technologies &amp; Fundamentals &nbsp;|&nbsp; <strong>Total Marks:</strong> 10 &nbsp;|&nbsp; <strong>Duration:</strong> 30 Minutes</p>
+  </header>
+
+  <hr>
+
+  <section>
+    <h2>1. General Instructions</h2>
+    <ul>
+      <li>All fields in the <strong>Student Details</strong> section are mandatory.</li>
+      <li>Read each question carefully before selecting your answer(s).</li>
+      <li><strong>Part A</strong> contains single-choice questions (select one option using radio buttons).</li>
+      <li><strong>Part B</strong> contains multiple-select questions (select all correct options using checkboxes).</li>
+      <li>There is no negative marking for incorrect answers.</li>
+      <li>Click the <strong>Submit Exam</strong> button once you have completed all questions.</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <form action="#" method="post">
+
+    <fieldset>
+      <legend><strong>2. Student Details</strong></legend>
+
+      <p>
+        <label for="studentName">Student Full Name: *</label><br>
+        <input type="text" id="studentName" name="studentName" required>
+      </p>
+
+      <p>
+        <label for="rollNo">Roll Number / Seat Number: *</label><br>
+        <input type="text" id="rollNo" name="rollNo" required>
+      </p>
+
+      <p>
+        <label for="course">Course / Branch: *</label><br>
+        <select id="course" name="course" required>
+          <option value="">-- Select Course --</option>
+          <option value="Computer Engineering">Computer Engineering</option>
+          <option value="Information Technology">Information Technology</option>
+          <option value="Electronics & Telecommunication">Electronics &amp; Telecommunication</option>
+          <option value="BCA / B.Sc. Computer Science">BCA / B.Sc. Computer Science</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="semester">Semester: *</label><br>
+        <input type="number" id="semester" name="semester" min="1" max="8" required>
+      </p>
+
+      <p>
+        <label for="studentEmail">Email ID: *</label><br>
+        <input type="email" id="studentEmail" name="studentEmail" required>
+      </p>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend><strong>3. Part A: Single-Choice Questions (2 Marks Each)</strong></legend>
+
+      <p><strong>Q1. What does HTML stand for?</strong></p>
+      <input type="radio" id="q1a" name="q1" value="A" required>
+      <label for="q1a">A) Hyper Text Markup Language</label><br>
+      <input type="radio" id="q1b" name="q1" value="B">
+      <label for="q1b">B) High Tech Modern Language</label><br>
+      <input type="radio" id="q1c" name="q1" value="C">
+      <label for="q1c">C) Hyperlink and Text Management Language</label><br>
+      <input type="radio" id="q1d" name="q1" value="D">
+      <label for="q1d">D) Home Tool Markup Language</label>
+
+      <br><br>
+
+      <p><strong>Q2. Which HTML tag is used to create a hyperlink?</strong></p>
+      <input type="radio" id="q2a" name="q2" value="A" required>
+      <label for="q2a">A) &lt;link&gt;</label><br>
+      <input type="radio" id="q2b" name="q2" value="B">
+      <label for="q2b">B) &lt;a&gt;</label><br>
+      <input type="radio" id="q2c" name="q2" value="C">
+      <label for="q2c">C) &lt;href&gt;</label><br>
+      <input type="radio" id="q2d" name="q2" value="D">
+      <label for="q2d">D) &lt;url&gt;</label>
+
+      <br><br>
+
+      <p><strong>Q3. Which input type allows a user to select a file from their device?</strong></p>
+      <input type="radio" id="q3a" name="q3" value="A" required>
+      <label for="q3a">A) type="upload"</label><br>
+      <input type="radio" id="q3b" name="q3" value="B">
+      <label for="q3b">B) type="document"</label><br>
+      <input type="radio" id="q3c" name="q3" value="C">
+      <label for="q3c">C) type="file"</label><br>
+      <input type="radio" id="q3d" name="q3" value="D">
+      <label for="q3d">D) type="attach"</label>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend><strong>4. Part B: Multiple-Select Questions (2 Marks Each — Select all that apply)</strong></legend>
+
+      <p><strong>Q4. Which of the following are valid HTML5 semantic elements?</strong></p>
+      <input type="checkbox" id="q4a" name="q4" value="article">
+      <label for="q4a">A) &lt;article&gt;</label><br>
+      <input type="checkbox" id="q4b" name="q4" value="section">
+      <label for="q4b">B) &lt;section&gt;</label><br>
+      <input type="checkbox" id="q4c" name="q4" value="container">
+      <label for="q4c">C) &lt;container&gt;</label><br>
+      <input type="checkbox" id="q4d" name="q4" value="footer">
+      <label for="q4d">D) &lt;footer&gt;</label>
+
+      <br><br>
+
+      <p><strong>Q5. Which attributes are commonly used with the HTML &lt;form&gt; tag?</strong></p>
+      <input type="checkbox" id="q5a" name="q5" value="action">
+      <label for="q5a">A) action</label><br>
+      <input type="checkbox" id="q5b" name="q5" value="method">
+      <label for="q5b">B) method</label><br>
+      <input type="checkbox" id="q5c" name="q5" value="src">
+      <label for="q5c">C) src</label><br>
+      <input type="checkbox" id="q5d" name="q5" value="enctype">
+      <label for="q5d">D) enctype</label>
+    </fieldset>
+
+    <br>
+
+    <p>
+      <input type="checkbox" id="confirm" name="confirm" required>
+      <label for="confirm">I have reviewed my answers and am ready to submit the examination. *</label>
+    </p>
+
+    <input type="submit" value="Submit Exam">
+    <input type="reset" value="Clear Responses">
+
+  </form>
+
+  <hr>
+
+  <footer>
+    <p>Online Examination System &copy; 2026</p>
+  </footer>
+
+</body>
+</html>

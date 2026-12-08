@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job Application &amp; Career Portal</title>
+</head>
+<body>
+
+  <header>
+    <h1>TechNova Solutions Pvt. Ltd. — Careers</h1>
+    <p>Build the future of software with our growing team.</p>
+    <nav>
+      <a href="#company">About Company</a> |
+      <a href="#jobs">Open Positions</a> |
+      <a href="#apply">Apply Now</a>
+    </nav>
+  </header>
+
+  <hr>
+
+  <section id="company">
+    <h2>1. About the Company</h2>
+    <p>
+      <strong>TechNova Solutions Pvt. Ltd.</strong> is a leading IT services and product engineering company specializing in cloud computing, web applications, and enterprise software.
+    </p>
+    <ul>
+      <li><strong>Headquarters:</strong> Pune, Maharashtra, India</li>
+      <li><strong>Industry:</strong> Information Technology &amp; Software</li>
+      <li><strong>Company Size:</strong> 250–500 Employees</li>
+      <li><strong>Website:</strong> https://example.com</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <section id="jobs">
+    <h2>2. Current Job Openings</h2>
+
+    <article>
+      <h3>Frontend Web Developer</h3>
+      <p><strong>Location:</strong> Pune / Hybrid &nbsp;|&nbsp; <strong>Experience:</strong> 1–3 Years &nbsp;|&nbsp; <strong>Job Type:</strong> Full-Time</p>
+      <p><strong>Job Description:</strong> Responsible for developing responsive user interfaces, collaborating with UI/UX designers, and optimizing web applications for speed and accessibility.</p>
+      <p><strong>Requirements:</strong></p>
+      <ul>
+        <li>Bachelor's degree in Computer Science, IT, or related field.</li>
+        <li>Strong proficiency in HTML5, CSS3, and modern JavaScript.</li>
+        <li>Experience with React or Angular is a plus.</li>
+      </ul>
+      <p><a href="#apply">Apply for this role &rarr;</a></p>
+    </article>
+
+    <br>
+
+    <article>
+      <h3>Backend Software Engineer</h3>
+      <p><strong>Location:</strong> Mumbai / Remote &nbsp;|&nbsp; <strong>Experience:</strong> 2–4 Years &nbsp;|&nbsp; <strong>Job Type:</strong> Full-Time</p>
+      <p><strong>Job Description:</strong> Design and maintain scalable REST APIs, manage relational databases, and ensure high system reliability and security.</p>
+      <p><strong>Requirements:</strong></p>
+      <ul>
+        <li>Proficiency in Python, Java, or Node.js.</li>
+        <li>Hands-on experience with SQL databases (MySQL / PostgreSQL).</li>
+        <li>Familiarity with Git and cloud deployment basics.</li>
+      </ul>
+      <p><a href="#apply">Apply for this role &rarr;</a></p>
+    </article>
+
+    <br>
+
+    <article>
+      <h3>UI/UX Designer</h3>
+      <p><strong>Location:</strong> Pune (On-Site) &nbsp;|&nbsp; <strong>Experience:</strong> 0–2 Years &nbsp;|&nbsp; <strong>Job Type:</strong> Full-Time</p>
+      <p><strong>Job Description:</strong> Create wireframes, interactive prototypes, and user-centered visual designs for web and mobile platforms.</p>
+      <p><strong>Requirements:</strong></p>
+      <ul>
+        <li>Proficiency in Figma, Adobe XD, or Sketch.</li>
+        <li>Strong portfolio demonstrating user research and visual design skills.</li>
+        <li>Good communication and teamwork abilities.</li>
+      </ul>
+      <p><a href="#apply">Apply for this role &rarr;</a></p>
+    </article>
+  </section>
+
+  <hr>
+
+  <section id="apply">
+    <h2>3. Job Application Form</h2>
+    <p>Complete the form below and attach your resume to apply.</p>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+      <fieldset>
+        <legend><strong>Personal Information</strong></legend>
+
+        <p>
+          <label for="applicantName">Full Name: *</label><br>
+          <input type="text" id="applicantName" name="applicantName" required>
+        </p>
+
+        <p>
+          <label for="applicantEmail">Email Address: *</label><br>
+          <input type="email" id="applicantEmail" name="applicantEmail" required>
+        </p>
+
+        <p>
+          <label for="applicantPhone">Phone Number: *</label><br>
+          <input type="tel" id="applicantPhone" name="applicantPhone" required>
+        </p>
+
+        <p>
+          <label for="city">Current City:</label><br>
+          <input type="text" id="city" name="city">
+        </p>
+      </fieldset>
+
+      <br>
+
+      <fieldset>
+        <legend><strong>Position &amp; Qualifications</strong></legend>
+
+        <p>
+          <label for="position">Position Applying For: *</label><br>
+          <select id="position" name="position" required>
+            <option value="">-- Select Job Role --</option>
+            <option value="Frontend Web Developer">Frontend Web Developer</option>
+            <option value="Backend Software Engineer">Backend Software Engineer</option>
+            <option value="UI/UX Designer">UI/UX Designer</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="experience">Total Years of Experience: *</label><br>
+          <input type="number" id="experience" name="experience" min="0" max="40" step="0.5" required>
+        </p>
+
+        <p>
+          <label for="qualification">Highest Qualification: *</label><br>
+          <input type="text" id="qualification" name="qualification" placeholder="e.g. B.E. Computer Engineering" required>
+        </p>
+
+        <p>
+          <label for="portfolio">LinkedIn / GitHub / Portfolio URL:</label><br>
+          <input type="url" id="portfolio" name="portfolio" placeholder="https://">
+        </p>
+
+        <p>
+          <label for="resume">Upload Resume (PDF, DOC, DOCX): *</label><br>
+          <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+        </p>
+
+        <p>
+          <label for="coverLetter">Cover Letter / Additional Notes:</label><br>
+          <textarea id="coverLetter" name="coverLetter" rows="5" cols="50" placeholder="Briefly explain why you are a good fit for this role..."></textarea>
+        </p>
+      </fieldset>
+
+      <br>
+
+      <p>
+        <input type="checkbox" id="declaration" name="declaration" required>
+        <label for="declaration">I confirm that the information provided above is true and accurate. *</label>
+      </p>
+
+      <input type="submit" value="Submit Application">
+      <input type="reset" value="Reset Form">
+
+    </form>
+  </section>
+
+  <hr>
+
+  <footer>
+    <p>&copy; 2026 TechNova Solutions Pvt. Ltd. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
