@@ -1,0 +1,341 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #17212b;
+    background-color: #ffffff;
+}
+
+:root {
+    --primary: #6c4df6;
+    --dark: #17152b;
+    --light: #f5f4ff;
+}
+
+/* NAVBAR */
+
+.navbar {
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    font-size: 27px;
+    letter-spacing: -1px;
+}
+
+.nav-link {
+    font-weight: 600;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--primary);
+}
+
+/* BUTTONS */
+
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #5236d9;
+    border-color: #5236d9;
+    transform: translateY(-2px);
+}
+
+/* HERO SECTION */
+
+.hero {
+    background: linear-gradient(120deg, #f6f4ff, #ffffff);
+    padding: 90px 0 110px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 5vw, 65px);
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.hero p {
+    max-width: 500px;
+}
+
+.hero-image {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* SEARCH SECTION */
+
+.search-section {
+    margin-top: -45px;
+    position: relative;
+    z-index: 2;
+}
+
+.search-box {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.form-control,
+.form-select {
+    padding: 12px;
+    border-radius: 9px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.2rem rgba(108, 77, 246, 0.15);
+}
+
+/* EVENTS SECTION */
+
+.section-padding {
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.category-btn {
+    margin: 5px;
+    border-radius: 30px;
+    padding: 9px 18px;
+    transition: 0.3s;
+}
+
+.category-btn.active,
+.category-btn:hover {
+    background-color: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+/* EVENT CARDS */
+
+.event-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+    transition: 0.3s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.event-card img {
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.event-card:hover img {
+    transform: scale(1.04);
+}
+
+.event-card .card-body {
+    padding: 22px;
+}
+
+.event-card .card-title {
+    font-size: 19px;
+    font-weight: 700;
+    min-height: 48px;
+}
+
+.event-card .badge {
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+/* NEWSLETTER */
+
+.newsletter-section {
+    background: var(--light);
+    padding: 70px 15px;
+}
+
+.newsletter-section h2 {
+    font-size: 35px;
+}
+
+.newsletter-form {
+    max-width: 550px;
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.newsletter-form input {
+    border-radius: 30px;
+}
+
+.newsletter-form button {
+    white-space: nowrap;
+}
+
+/* FOOTER */
+
+.footer {
+    background-color: var(--dark);
+    color: white;
+    padding: 50px 0 25px;
+}
+
+.footer p {
+    color: #aaa8bd;
+    margin-top: 12px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 22px;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: var(--primary);
+}
+
+/* MODALS */
+
+.modal-content {
+    border: none;
+    border-radius: 15px;
+}
+
+.modal-header {
+    border-bottom: 1px solid #eeeeee;
+}
+
+.modal-footer {
+    border-top: 1px solid #eeeeee;
+}
+
+/* RESPONSIVE DESIGN */
+
+/* Tablets */
+
+@media (max-width: 991px) {
+
+    .hero {
+        padding: 65px 0 80px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-image {
+        height: 350px;
+    }
+
+    .section-padding {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+}
+
+/* Mobile Phones */
+
+@media (max-width: 767px) {
+
+    .hero {
+        padding: 50px 0 75px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-image {
+        height: 280px;
+        margin-top: 20px;
+    }
+
+    .search-section {
+        margin-top: -30px;
+    }
+
+    .search-box {
+        padding: 18px;
+    }
+
+    .section-padding {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .category-btn {
+        font-size: 13px;
+        padding: 8px 13px;
+    }
+
+    .event-card img {
+        height: 200px;
+    }
+
+    .newsletter-section h2 {
+        font-size: 28px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .newsletter-form button {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .footer {
+        padding: 40px 0 20px;
+    }
+
+}
+
+/* Small Mobile Phones */
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .category-btn {
+        margin: 3px;
+        font-size: 12px;
+    }
+
+}

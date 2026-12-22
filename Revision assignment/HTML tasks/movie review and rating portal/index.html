@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Review &amp; Rating Portal</title>
+</head>
+<body>
+
+    <header>
+        <h1>Movie Review &amp; Rating Portal</h1>
+        <p>Your ultimate destination for honest movie reviews, ratings, cast details, and official trailers.</p>
+        <hr>
+    </header>
+
+    <main>
+        <article>
+            <h2>1. Inception</h2>
+            <table border="1" cellpadding="10" cellspacing="0">
+                <tr>
+                    <td rowspan="4" align="center">
+                        <img src="https://www.imdb.com/title/tt1375666/" alt="Inception Movie Poster" width="200" height="300">
+                    </td>
+                    <td><strong>Release Date:</strong> July 16, 2010</td>
+                </tr>
+                <tr>
+                    <td><strong>Rating:</strong> &#9733;&#9733;&#9733;&#9733;&#9733; (8.8 / 10)</td>
+                </tr>
+                <tr>
+                    <td>
+                        <strong>Cast Details:</strong>
+                        <ul>
+                            <li><strong>Director:</strong> Christopher Nolan</li>
+                            <li><strong>Lead Actors:</strong> Leonardo DiCaprio, Joseph Gordon-Levitt, Elliot Page, Tom Hardy</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <strong>Review Description:</strong>
+                        <p>
+                            <em>Inception</em> is a mind-bending sci-fi thriller that blends stunning visual effects with an emotionally grounded story. 
+                            Christopher Nolan crafts a complex heist inside the architecture of dreams, supported by Hans Zimmer's iconic score and top-tier performances.
+                        </p>
+                    </td>
+                </tr>
+            </table>
+
+            <h4>Official Trailer:</h4>
+            <iframe width="480" height="270" src="https://youtube.com" title="Inception Official Trailer" frameborder="0" allowfullscreen></iframe>
+        </article>
+
+        <br><hr><br>
+
+        <article>
+            <h2>2. Interstellar</h2>
+            <table border="1" cellpadding="10" cellspacing="0">
+                <tr>
+                    <td rowspan="4" align="center">
+                        <img src="https://placeholder.com" alt="Interstellar Movie Poster" width="200" height="300">
+                    </td>
+                    <td><strong>Release Date:</strong> November 7, 2014</td>
+                </tr>
+                <tr>
+                    <td><strong>Rating:</strong> &#9733;&#9733;&#9733;&#9733;&#9733; (8.7 / 10)</td>
+                </tr>
+                <tr>
+                    <td>
+                        <strong>Cast Details:</strong>
+                        <ul>
+                            <li><strong>Director:</strong> Christopher Nolan</li>
+                            <li><strong>Lead Actors:</strong> Matthew McConaughey, Anne Hathaway, Jessica Chastain, Michael Caine</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <strong>Review Description:</strong>
+                        <p>
+                            <em>Interstellar</em> is an ambitious space epic exploring love, time dilation, and human survival. 
+                            With breathtaking depictions of black holes and wormholes backed by real astrophysics, it delivers both grand spectacle and deep emotional resonance.
+                        </p>
+                    </td>
+                </tr>
+            </table>
+
+            <h4>Official Trailer:</h4>
+            <iframe width="480" height="270" src="https://youtube.com" title="Interstellar Official Trailer" frameborder="0" allowfullscreen></iframe>
+        </article>
+
+        <br><hr><br>
+
+        <section>
+            <h2>Submit Your Movie Review</h2>
+            <form action="#" method="post">
+                <label for="movie"><strong>Select Movie:</strong></label><br>
+                <select id="movie" name="movie">
+                    <option value="inception">Inception</option>
+                    <option value="interstellar">Interstellar</option>
+                </select>
+                <br><br>
+
+                <label for="username"><strong>Your Name:</strong></label><br>
+                <input type="text" id="username" name="username" required>
+                <br><br>
+
+                <label for="rating"><strong>Your Rating (1 to 10):</strong></label><br>
+                <input type="number" id="rating" name="rating" min="1" max="10" required>
+                <br><br>
+
+                <label for="review"><strong>Review Description:</strong></label><br>
+                <textarea id="review" name="review" rows="4" cols="50" required></textarea>
+                <br><br>
+
+                <button type="submit">Post Review</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Movie Review &amp; Rating Portal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

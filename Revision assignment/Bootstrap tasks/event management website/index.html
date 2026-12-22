@@ -1,0 +1,486 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventify | Event Management</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+            <span class="text-primary">Event</span>ify.
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#events" class="btn btn-primary rounded-pill px-4">
+                Explore Events
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+                <span class="badge bg-light text-primary p-2 mb-3">
+                    DISCOVER AMAZING EXPERIENCES
+                </span>
+
+                <h1>
+                    Find Your Next
+                    <span class="text-primary">Great</span>
+                    Experience.
+                </h1>
+
+                <p class="lead text-secondary my-4">
+                    Discover exciting events, workshops, concerts and
+                    experiences happening around you.
+                </p>
+
+                <a href="#events" class="btn btn-primary btn-lg rounded-pill px-4">
+                    Explore Events <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="col-lg-6 mt-5 mt-lg-0">
+                <img
+                    src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1000&q=80"
+                    class="img-fluid hero-image"
+                    alt="Live music event">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SEARCH SECTION -->
+<section class="container search-section">
+    <div class="search-box row g-3 align-items-end">
+
+        <div class="col-md-4">
+            <label class="form-label">Search Event</label>
+            <input type="text" id="searchInput"
+                class="form-control" placeholder="Enter event name...">
+        </div>
+
+        <div class="col-md-3">
+            <label class="form-label">Location</label>
+            <select id="locationFilter" class="form-select">
+                <option value="">All Locations</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Pune">Pune</option>
+                <option value="Nashik">Nashik</option>
+                <option value="Online">Online</option>
+            </select>
+        </div>
+
+        <div class="col-md-3">
+            <label class="form-label">Category</label>
+            <select id="categoryFilter" class="form-select">
+                <option value="">All Categories</option>
+                <option value="Music">Music</option>
+                <option value="Technology">Technology</option>
+                <option value="Business">Business</option>
+                <option value="Art">Art</option>
+                <option value="Wellness">Wellness</option>
+            </select>
+        </div>
+
+        <div class="col-md-2">
+            <button class="btn btn-primary w-100" onclick="filterEvents()">
+                Search
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<!-- EVENTS SECTION -->
+<section class="container section-padding" id="events">
+
+    <div class="text-center mb-5">
+        <span class="text-primary fw-bold">EXPLORE EVENTS</span>
+        <h2 class="fw-bold mt-2">Upcoming Events</h2>
+        <p class="text-secondary">
+            Find the perfect event and make unforgettable memories.
+        </p>
+    </div>
+
+    <!-- CATEGORY BUTTONS -->
+    <div class="text-center mb-4">
+        <button class="btn btn-outline-primary category-btn active"
+            onclick="selectCategory('')">All</button>
+
+        <button class="btn btn-outline-primary category-btn"
+            onclick="selectCategory('Music')">Music</button>
+
+        <button class="btn btn-outline-primary category-btn"
+            onclick="selectCategory('Technology')">Technology</button>
+
+        <button class="btn btn-outline-primary category-btn"
+            onclick="selectCategory('Business')">Business</button>
+
+        <button class="btn btn-outline-primary category-btn"
+            onclick="selectCategory('Art')">Art</button>
+
+        <button class="btn btn-outline-primary category-btn"
+            onclick="selectCategory('Wellness')">Wellness</button>
+    </div>
+
+    <!-- EVENT CARDS -->
+    <div class="row g-4" id="eventContainer">
+
+        <!-- Event 1 -->
+        <div class="col-lg-4 col-md-6 event-item"
+            data-name="Neon Nights Music Festival"
+            data-category="Music" data-location="Mumbai">
+
+            <div class="card event-card h-100">
+                <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=800&q=80"
+                    class="card-img-top" alt="Music Festival">
+
+                <div class="card-body">
+                    <span class="badge bg-primary">Music</span>
+                    <h5 class="card-title mt-3">Neon Nights Music Festival</h5>
+
+                    <p class="text-secondary">
+                        <i class="bi bi-calendar"></i> 21 June 2026
+                    </p>
+                    <p class="text-secondary">
+                        <i class="bi bi-geo-alt"></i> Mumbai
+                    </p>
+
+                    <div class="d-flex justify-content-between align-items-center">
+                        <strong>₹799</strong>
+                        <button class="btn btn-outline-primary btn-sm"
+                            onclick="showDetails(1)">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="col-lg-4 col-md-6 event-item"
+            data-name="FutureTech Summit"
+            data-category="Technology" data-location="Pune">
+
+            <div class="card event-card h-100">
+                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80"
+                    class="card-img-top" alt="Technology Summit">
+
+                <div class="card-body">
+                    <span class="badge bg-success">Technology</span>
+                    <h5 class="card-title mt-3">FutureTech Summit 2026</h5>
+
+                    <p class="text-secondary">
+                        <i class="bi bi-calendar"></i> 28 June 2026
+                    </p>
+                    <p class="text-secondary">
+                        <i class="bi bi-geo-alt"></i> Pune
+                    </p>
+
+                    <div class="d-flex justify-content-between align-items-center">
+                        <strong>₹499</strong>
+                        <button class="btn btn-outline-primary btn-sm"
+                            onclick="showDetails(2)">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Event 3 -->
+        <div class="col-lg-4 col-md-6 event-item"
+            data-name="Creative Canvas"
+            data-category="Art" data-location="Nashik">
+
+            <div class="card event-card h-100">
+                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80"
+                    class="card-img-top" alt="Art Workshop">
+
+                <div class="card-body">
+                    <span class="badge bg-warning text-dark">Art</span>
+                    <h5 class="card-title mt-3">The Creative Canvas</h5>
+
+                    <p class="text-secondary">
+                        <i class="bi bi-calendar"></i> 5 July 2026
+                    </p>
+                    <p class="text-secondary">
+                        <i class="bi bi-geo-alt"></i> Nashik
+                    </p>
+
+                    <div class="d-flex justify-content-between align-items-center">
+                        <strong>₹299</strong>
+                        <button class="btn btn-outline-primary btn-sm"
+                            onclick="showDetails(3)">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Event 4 -->
+        <div class="col-lg-4 col-md-6 event-item"
+            data-name="Startup Founders Meetup"
+            data-category="Business" data-location="Pune">
+
+            <div class="card event-card h-100">
+                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80"
+                    class="card-img-top" alt="Business Meetup">
+
+                <div class="card-body">
+                    <span class="badge bg-danger">Business</span>
+                    <h5 class="card-title mt-3">Startup & Founders Meetup</h5>
+
+                    <p class="text-secondary">
+                        <i class="bi bi-calendar"></i> 12 July 2026
+                    </p>
+                    <p class="text-secondary">
+                        <i class="bi bi-geo-alt"></i> Pune
+                    </p>
+
+                    <div class="d-flex justify-content-between align-items-center">
+                        <strong>₹199</strong>
+                        <button class="btn btn-outline-primary btn-sm"
+                            onclick="showDetails(4)">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Event 5 -->
+        <div class="col-lg-4 col-md-6 event-item"
+            data-name="Mindful Morning Retreat"
+            data-category="Wellness" data-location="Nashik">
+
+            <div class="card event-card h-100">
+                <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80"
+                    class="card-img-top" alt="Yoga Retreat">
+
+                <div class="card-body">
+                    <span class="badge bg-info text-dark">Wellness</span>
+                    <h5 class="card-title mt-3">Mindful Morning Retreat</h5>
+
+                    <p class="text-secondary">
+                        <i class="bi bi-calendar"></i> 19 July 2026
+                    </p>
+                    <p class="text-secondary">
+                        <i class="bi bi-geo-alt"></i> Nashik
+                    </p>
+
+                    <div class="d-flex justify-content-between align-items-center">
+                        <strong>Free</strong>
+                        <button class="btn btn-outline-primary btn-sm"
+                            onclick="showDetails(5)">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Event 6 -->
+        <div class="col-lg-4 col-md-6 event-item"
+            data-name="Design Beyond Boundaries"
+            data-category="Technology" data-location="Online">
+
+            <div class="card event-card h-100">
+                <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=800&q=80"
+                    class="card-img-top" alt="Design Workshop">
+
+                <div class="card-body">
+                    <span class="badge bg-success">Technology</span>
+                    <h5 class="card-title mt-3">Design Beyond Boundaries</h5>
+
+                    <p class="text-secondary">
+                        <i class="bi bi-calendar"></i> 8 August 2026
+                    </p>
+                    <p class="text-secondary">
+                        <i class="bi bi-geo-alt"></i> Online
+                    </p>
+
+                    <div class="d-flex justify-content-between align-items-center">
+                        <strong>₹149</strong>
+                        <button class="btn btn-outline-primary btn-sm"
+                            onclick="showDetails(6)">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <p id="noResults" class="text-center text-secondary mt-4 d-none">
+        No events found. Try another search.
+    </p>
+
+</section>
+
+<!-- ABOUT / NEWSLETTER -->
+<section class="newsletter-section" id="about">
+    <div class="container text-center">
+        <h2 class="fw-bold">Never Miss an Event!</h2>
+        <p>Subscribe to receive updates about upcoming events.</p>
+
+        <form id="newsletterForm" class="newsletter-form mx-auto">
+            <input type="email" id="newsletterEmail"
+                class="form-control" placeholder="Enter your email" required>
+
+            <button type="submit" class="btn btn-primary px-4">
+                Subscribe
+            </button>
+        </form>
+        <p id="newsletterMessage" class="mt-3"></p>
+    </div>
+</section>
+
+<!-- EVENT DETAILS MODAL -->
+<div class="modal fade" id="detailsModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="detailsTitle">Event Details</h5>
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <p id="detailsDescription"></p>
+                <p id="detailsDate"></p>
+                <p id="detailsLocation"></p>
+                <p id="detailsPrice" class="fw-bold"></p>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="detailsRegister">
+                    Register Now
+                </button>
+                <button class="btn btn-secondary" data-bs-dismiss="modal">
+                    Close
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- REGISTRATION MODAL -->
+<div class="modal fade" id="registrationModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Event Registration</h5>
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <div id="registrationSuccess" class="alert alert-success d-none">
+                    Registration successful! This is a demo confirmation.
+                </div>
+
+                <form id="registrationForm">
+
+                    <div class="mb-3">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" id="fullName"
+                            class="form-control" required minlength="2">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" id="email"
+                            class="form-control" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" id="phone"
+                            class="form-control"
+                            pattern="[0-9+() -]{7,18}" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Number of Tickets</label>
+                        <select id="tickets" class="form-select">
+                            <option value="1">1 Ticket</option>
+                            <option value="2">2 Tickets</option>
+                            <option value="3">3 Tickets</option>
+                            <option value="4">4 Tickets</option>
+                        </select>
+                    </div>
+
+                    <div class="form-check mb-3">
+                        <input type="checkbox" id="terms"
+                            class="form-check-input" required>
+                        <label class="form-check-label">
+                            I agree to the terms and conditions.
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">
+                        Complete Registration
+                    </button>
+
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer text-center" id="contact">
+    <div class="container">
+        <h4 class="fw-bold">
+            <span class="text-primary">Event</span>ify.
+        </h4>
+
+        <p>Making every event a memorable experience.</p>
+
+        <div class="social-icons mb-3">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+
+        <p class="small mb-0">
+            © 2026 Eventify. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>

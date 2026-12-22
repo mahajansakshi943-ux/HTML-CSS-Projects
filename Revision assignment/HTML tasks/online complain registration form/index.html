@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Complaint Registration Form</title>
+</head>
+<body>
+
+    <header>
+        <h1>Online Complaint Registration Form</h1>
+        <p>Please fill out the form below to register your complaint. Our support team will get back to you promptly.</p>
+        <hr>
+    </header>
+
+    <main>
+        <form action="#" method="post" enctype="multipart/form-data">
+            
+            <fieldset>
+                <legend><strong>1. Contact Details</strong></legend>
+                <table cellpadding="8">
+                    <tr>
+                        <td><label for="fullname">Full Name:*</label></td>
+                        <td><input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="email">Email Address:*</label></td>
+                        <td><input type="email" id="email" name="email" placeholder="example@domain.com" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="phone">Phone Number:*</label></td>
+                        <td><input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="address">Address:</label></td>
+                        <td><textarea id="address" name="address" rows="2" cols="35" placeholder="Enter your residential or office address"></textarea></td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend><strong>2. Complaint Details</strong></legend>
+                <table cellpadding="8">
+                    <tr>
+                        <td><label for="category">Complaint Category:*</label></td>
+                        <td>
+                            <select id="category" name="category" required>
+                                <option value="">-- Select Category --</option>
+                                <option value="billing">Billing &amp; Payments</option>
+                                <option value="technical">Technical / Network Issue</option>
+                                <option value="service">Customer Service</option>
+                                <option value="product">Product Defect / Delivery</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Priority Level:*</td>
+                        <td>
+                            <input type="radio" id="low" name="priority" value="Low" required>
+                            <label for="low">Low</label>
+
+                            <input type="radio" id="medium" name="priority" value="Medium">
+                            <label for="medium">Medium</label>
+
+                            <input type="radio" id="high" name="priority" value="High">
+                            <label for="high">High</label>
+
+                            <input type="radio" id="urgent" name="priority" value="Urgent">
+                            <label for="urgent">Urgent</label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="description">Complaint Description:*</label></td>
+                        <td>
+                            <textarea id="description" name="description" rows="5" cols="45" placeholder="Describe your issue in detail..." required></textarea>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="attachment">Supporting Attachment:</label></td>
+                        <td>
+                            <input type="file" id="attachment" name="attachment" accept=".jpg,.jpeg,.png,.pdf,.doc,.docx">
+                            <br><small>(Accepted formats: JPG, PNG, PDF, DOC)</small>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="resolution_date">Preferred Resolution Date:*</label></td>
+                        <td><input type="date" id="resolution_date" name="resolution_date" required></td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <br>
+
+            <div>
+                <button type="submit">Submit Complaint</button>
+                <button type="reset">Clear Form</button>
+            </div>
+
+        </form>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Customer Support &amp; Grievance Portal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

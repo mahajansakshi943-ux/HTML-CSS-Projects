@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animated Timeline &amp; Progress Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="tracker-container">
+
+    <!-- Header & Overall Progress Tracker -->
+    <header class="tracker-header">
+      <h1>Project Delivery Roadmap</h1>
+      <p>Track key development milestones and live completion status.</p>
+
+      <div class="progress-summary">
+        <div class="progress-info">
+          <span>Overall Completion</span>
+          <strong>65% (3 of 5 Milestones)</strong>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Vertical Animated Timeline -->
+    <section class="timeline">
+      <!-- Animated Vertical Progress Line -->
+      <div class="timeline-line">
+        <div class="timeline-line-fill"></div>
+      </div>
+
+      <!-- Milestone 1: Completed -->
+      <div class="timeline-item completed" style="--delay: 0.1s;">
+        <div class="marker">&#10003;</div>
+        <div class="milestone-card">
+          <div class="card-top">
+            <span class="date">Week 1 &bull; Nov 04, 2026</span>
+            <span class="status-badge">Completed</span>
+          </div>
+          <h3>1. Requirement Analysis &amp; Wireframing</h3>
+          <p>Gathered stakeholder requirements, finalized user flows, and approved low-fidelity UI wireframes.</p>
+        </div>
+      </div>
+
+      <!-- Milestone 2: Completed -->
+      <div class="timeline-item completed" style="--delay: 0.25s;">
+        <div class="marker">&#10003;</div>
+        <div class="milestone-card">
+          <div class="card-top">
+            <span class="date">Week 3 &bull; Nov 18, 2026</span>
+            <span class="status-badge">Completed</span>
+          </div>
+          <h3>2. UI/UX Design &amp; Prototyping</h3>
+          <p>Designed responsive components, typography tokens, and interactive Figma prototypes for all screens.</p>
+        </div>
+      </div>
+
+      <!-- Milestone 3: Active / In Progress -->
+      <div class="timeline-item active" style="--delay: 0.4s;">
+        <div class="marker pulse-ring">&#9881;</div>
+        <div class="milestone-card">
+          <div class="card-top">
+            <span class="date">Week 5 &bull; Dec 08, 2026</span>
+            <span class="status-badge">In Progress</span>
+          </div>
+          <h3>3. Frontend &amp; API Development</h3>
+          <p>Building responsive web modules, integrating REST endpoints, and implementing authentication flows.</p>
+        </div>
+      </div>
+
+      <!-- Milestone 4: Upcoming -->
+      <div class="timeline-item upcoming" style="--delay: 0.55s;">
+        <div class="marker">4</div>
+        <div class="milestone-card">
+          <div class="card-top">
+            <span class="date">Week 7 &bull; Dec 22, 2026</span>
+            <span class="status-badge">Upcoming</span>
+          </div>
+          <h3>4. Quality Assurance &amp; Security Testing</h3>
+          <p>End-to-end automated testing, cross-browser checks, and performance optimization audits.</p>
+        </div>
+      </div>
+
+      <!-- Milestone 5: Upcoming -->
+      <div class="timeline-item upcoming" style="--delay: 0.7s;">
+        <div class="marker">5</div>
+        <div class="milestone-card">
+          <div class="card-top">
+            <span class="date">Week 8 &bull; Dec 30, 2026</span>
+            <span class="status-badge">Scheduled</span>
+          </div>
+          <h3>5. Production Launch &amp; Handover</h3>
+          <p>Cloud deployment, SSL &amp; domain configuration, and final documentation handover to the client.</p>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
