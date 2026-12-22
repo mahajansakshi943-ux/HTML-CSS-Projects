@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Practice </title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            transition: background-color 0.3s;
+        }
+        .task-box {
+            background: rgba(255, 255, 255, 0.9);
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        .highlight {
+            background-color: yellow;
+            color: darkblue;
+            font-weight: bold;
+            padding: 8px;
+            border: 2px solid black;
+        }
+        table {
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 8px 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>DOM Practice </h1>
+
+    <!-- 1. Change heading text on button click -->
+    <div class="task-box">
+        <h3>1. Change Heading Text</h3>
+        <h2 id="heading1">Original Heading</h2>
+        <button onclick="changeText()">Change Text</button>
+    </div>
+
+    <!-- 2. Change background color using buttons -->
+    <div class="task-box">
+        <h3>2. Change Background Color</h3>
+        <button onclick="changeBg('lightblue')">Light Blue</button>
+        <button onclick="changeBg('lightgreen')">Light Green</button>
+        <button onclick="changeBg('lightcoral')">Light Coral</button>
+        <button onclick="changeBg('white')">Reset</button>
+    </div>
+
+    <!-- 3. Show and hide password -->
+    <div class="task-box">
+        <h3>3. Show and Hide Password</h3>
+        <input type="password" id="pwdInput" placeholder="Enter password">
+        <button id="togglePwdBtn">Show</button>
+    </div>
+
+    <!-- 4. Display live character count -->
+    <div class="task-box">
+        <h3>4. Display Live Character Count</h3>
+        <textarea id="charInput" rows="3" cols="35" placeholder="Type something..."></textarea>
+        <p>Character Count: <span id="charCount">0</span></p>
+    </div>
+
+    <!-- 5. Change image on button click -->
+    <div class="task-box">
+        <h3>5. Change Image on Button Click</h3>
+        <img id="sampleImg" src="https://placeholder.com" alt="Sample">
+        <br><br>
+        <button onclick="changeImage()">Change Image</button>
+    </div>
+
+    <!-- 6. Add and remove CSS classes -->
+    <div class="task-box">
+        <h3>6. Add and Remove CSS Classes</h3>
+        <p id="styleText">Watch my style change!</p>
+        <button onclick="addHighlight()">Add Class</button>
+        <button onclick="removeHighlight()">Remove Class</button>
+        <button onclick="toggleHighlight()">Toggle Class</button>
+    </div>
+
+    <!-- 7. Add students dynamically to a list -->
+    <div class="task-box">
+        <h3>7. Add Students Dynamically to a List</h3>
+        <input type="text" id="studentInput" placeholder="Enter student name">
+        <button onclick="addStudent()">Add Student</button>
+        <ul id="studentList"></ul>
+    </div>
+
+    <!-- 8. Delete table rows -->
+    <div class="task-box">
+        <h3>8. Delete Table Rows</h3>
+        <table id="studentTable">
+            <tr>
+                <th>Name</th>
+                <th>Action</th>
+            </tr>
+            <tr>
+                <td>Aarav</td>
+                <td><button class="deleteBtn">Delete</button></td>
+            </tr>
+            <tr>
+                <td>Diya</td>
+                <td><button class="deleteBtn">Delete</button></td>
+            </tr>
+            <tr>
+                <td>Rohan</td>
+                <td><button class="deleteBtn">Delete</button></td>
+            </tr>
+        </table>
+    </div>
+
+    <script>
+        // Task 1: Change heading text
+        function changeText() {
+            document.getElementById("heading1").textContent = "Heading Changed!";
+        }
+
+        // Task 2: Change background color
+        function changeBg(color) {
+            document.body.style.backgroundColor = color;
+        }
+
+        // Task 3: Show and hide password
+        const pwdInput = document.getElementById("pwdInput");
+        const togglePwdBtn = document.getElementById("togglePwdBtn");
+        togglePwdBtn.addEventListener("click", function () {
+            if (pwdInput.type === "password") {
+                pwdInput.type = "text";
+                togglePwdBtn.textContent = "Hide";
+            } else {
+                pwdInput.type = "password";
+                togglePwdBtn.textContent = "Show";
+            }
+        });
+
+        // Task 4: Live character count
+        const charInput = document.getElementById("charInput");
+        const charCount = document.getElementById("charCount");
+        charInput.addEventListener("input", function () {
+            charCount.textContent = charInput.value.length;
+        });
+
+        // Task 5: Change image on button click
+        let isFirstImg = true;
+        function changeImage() {
+            const img = document.getElementById("sampleImg");
+            if (isFirstImg) {
+                img.setAttribute("src", "https://placeholder.com");
+            } else {
+                img.setAttribute("src", "https://placeholder.com");
+            }
+            isFirstImg = !isFirstImg;
+        }
+
+        // Task 6: Add and remove CSS classes
+        const styleText = document.getElementById("styleText");
+        function addHighlight() {
+            styleText.classList.add("highlight");
+        }
+        function removeHighlight() {
+            styleText.classList.remove("highlight");
+        }
+        function toggleHighlight() {
+            styleText.classList.toggle("highlight");
+        }
+
+        // Task 7: Add students dynamically
+        function addStudent() {
+            const input = document.getElementById("studentInput");
+            if (input.value.trim() === "") return;
+
+            const li = document.createElement("li");
+            li.textContent = input.value;
+            document.getElementById("studentList").appendChild(li);
+            input.value = "";
+        }
+
+        // Task 8: Delete table rows (Event Delegation)
+        document.getElementById("studentTable").addEventListener("click", function (event) {
+            if (event.target.classList.contains("deleteBtn")) {
+                event.target.closest("tr").remove();
+            }
+        });
+    </script>
+
+</body>
+</html>
